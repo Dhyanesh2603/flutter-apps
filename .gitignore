@@ -1,0 +1,9 @@
+.dart_tool/
+build/
+*.apk
+*.aab
+*.ipa
+.env
+.env.local
+__pycache__/
+.DS_Store
